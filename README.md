@@ -141,3 +141,19 @@ Add usage examples alongside new API bindings.
 [![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 Released under MIT.
 If this helps you, drop a ⭐.
+
+
+## License
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+open-glean is licensed under the **MIT License**. See [LICENSE](LICENSE) for the full text.
+
+### What this means
+- ✅ Commercial use — build it into your product
+- ✅ Modification — change the source code
+- ✅ Distribution — share with others
+- ✅ Private use — no need to publish
+- ❌ Liability — software is provided "as is"
+
+Attribution appreciated but not required.
