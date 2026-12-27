@@ -157,3 +157,10 @@ open-glean is licensed under the **MIT License**. See [LICENSE](LICENSE) for the
 - ❌ Liability — software is provided "as is"
 
 Attribution appreciated but not required.
+
+
+## 🐳 Docker
+Images are built automatically by GitHub Actions.
+Pin tag to avoid unexpected breaking updates.
+## 📄 License
+MIT
